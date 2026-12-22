@@ -1,3 +1,5 @@
+_Implemented under https://github.com/jensenhill/Fortis/issues/28_
+
 The purpose of the project's GitHub Actions workflow is to automate the continuous integration (CI) process. Running when a pull request is opened against the `main` branch, the workflow validates code quality, security, and automated testing.
 
 | Step | Tool | Purpose |
