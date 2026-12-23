@@ -1,3 +1,4 @@
+A new role, `Phishing`, has been added.
 
 ## Supported Models
 | Model | RAM | VRAM | License | Parameters | Link |
